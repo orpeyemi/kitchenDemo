@@ -1,0 +1,7 @@
+{
+  "name": "BistroFlow Wi-Fi Demo - Mama T's Kitchen",
+  "description": "A high-converting, interactive Wi-Fi splash page demo for restaurants, featuring menu previews, WhatsApp VIP capture, and AI-powered dish recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
